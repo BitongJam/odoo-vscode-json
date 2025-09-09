@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Odoo - name",
+      "type": "python",
+      "request": "launch",
+      "program": "/opt/name/name/odoo-bin",
+      "args": [
+        "-c", "/etc/tradingv14.conf",
+        "--logfile", "/var/log/name/name-server.log",
+        "--dev=all"
+      ],
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONPATH": "/opt/name/name-venv/lib/python3.8/site-packages"
+      },
+      "python": "/opt/name/name-venv/bin/python3",
+      //"justMyCode": false  // This line tells VS Code to debug everything, not just your code
+    },
+  ]
+}
